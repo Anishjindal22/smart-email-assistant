@@ -1,0 +1,11 @@
+com\example\emailassistant\auth\SignupRequest.class
+com\example\emailassistant\auth\AuthController.class
+com\example\emailassistant\user\RoleRepository.class
+com\example\emailassistant\email\ResponseEmailRepository.class
+com\example\emailassistant\bootstrap\DataInitializer.class
+com\example\emailassistant\user\User.class
+com\example\emailassistant\EmailAssistantApplication.class
+com\example\emailassistant\user\Role.class
+com\example\emailassistant\admin\AdminController.class
+com\example\emailassistant\email\ResponseEmail.class
+com\example\emailassistant\user\UserRepository.class

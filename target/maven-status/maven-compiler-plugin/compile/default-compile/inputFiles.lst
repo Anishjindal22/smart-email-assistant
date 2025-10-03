@@ -1,0 +1,15 @@
+C:\Users\Anish Jindal\OneDrive\Desktop\APCF\APCFINAL\APC\email-assistant\src\main\java\com\example\emailassistant\admin\AdminController.java
+C:\Users\Anish Jindal\OneDrive\Desktop\APCF\APCFINAL\APC\email-assistant\src\main\java\com\example\emailassistant\auth\AuthController.java
+C:\Users\Anish Jindal\OneDrive\Desktop\APCF\APCFINAL\APC\email-assistant\src\main\java\com\example\emailassistant\auth\SignupRequest.java
+C:\Users\Anish Jindal\OneDrive\Desktop\APCF\APCFINAL\APC\email-assistant\src\main\java\com\example\emailassistant\bootstrap\DataInitializer.java
+C:\Users\Anish Jindal\OneDrive\Desktop\APCF\APCFINAL\APC\email-assistant\src\main\java\com\example\emailassistant\email\ResponseEmail.java
+C:\Users\Anish Jindal\OneDrive\Desktop\APCF\APCFINAL\APC\email-assistant\src\main\java\com\example\emailassistant\email\ResponseEmailRepository.java
+C:\Users\Anish Jindal\OneDrive\Desktop\APCF\APCFINAL\APC\email-assistant\src\main\java\com\example\emailassistant\EmailAssistantApplication.java
+C:\Users\Anish Jindal\OneDrive\Desktop\APCF\APCFINAL\APC\email-assistant\src\main\java\com\example\emailassistant\gemini\GeminiService.java
+C:\Users\Anish Jindal\OneDrive\Desktop\APCF\APCFINAL\APC\email-assistant\src\main\java\com\example\emailassistant\security\CustomUserDetailsService.java
+C:\Users\Anish Jindal\OneDrive\Desktop\APCF\APCFINAL\APC\email-assistant\src\main\java\com\example\emailassistant\security\SecurityConfig.java
+C:\Users\Anish Jindal\OneDrive\Desktop\APCF\APCFINAL\APC\email-assistant\src\main\java\com\example\emailassistant\user\Role.java
+C:\Users\Anish Jindal\OneDrive\Desktop\APCF\APCFINAL\APC\email-assistant\src\main\java\com\example\emailassistant\user\RoleRepository.java
+C:\Users\Anish Jindal\OneDrive\Desktop\APCF\APCFINAL\APC\email-assistant\src\main\java\com\example\emailassistant\user\User.java
+C:\Users\Anish Jindal\OneDrive\Desktop\APCF\APCFINAL\APC\email-assistant\src\main\java\com\example\emailassistant\user\UserRepository.java
+C:\Users\Anish Jindal\OneDrive\Desktop\APCF\APCFINAL\APC\email-assistant\src\main\java\com\example\emailassistant\web\DashboardController.java
